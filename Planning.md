@@ -3,3 +3,6 @@
 ![](https://media.ncd.io/20170721184116/spdt.gif)
 
 [Relay Computing Basics](https://ncd.io/relay-basics/)
+
+For integrating paper.js into Angular, see:
+https://github.com/alexjlockwood/ShapeShifter

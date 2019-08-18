@@ -5,4 +5,5 @@
 [Relay Computing Basics](https://ncd.io/relay-basics/)
 
 For integrating paper.js into Angular, see:
-https://github.com/alexjlockwood/ShapeShifter
+- https://github.com/alexjlockwood/ShapeShifter
+- https://stackblitz.com/edit/paperjs
